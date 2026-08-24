@@ -1,0 +1,26 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { email = "gedman4b@yahoo.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.69",
+    "fastapi>=0.115",
+    "httpx>=0.28",
+    "msal>=1.31",
+    "pydantic>=2.10",
+    "pydantic-settings>=2.7",
+    "python-dotenv>=1.0",
+    "uvicorn[standard]>=0.34",
+]
+
+[project.scripts]
+backend = "backend:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"

@@ -1,0 +1,8 @@
+fastapi>=0.115
+uvicorn[standard]>=0.34
+anthropic>=0.69
+pydantic>=2.10
+pydantic-settings>=2.7
+httpx>=0.28
+msal>=1.31
+python-dotenv>=1.0

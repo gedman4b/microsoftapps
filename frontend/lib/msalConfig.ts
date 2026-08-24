@@ -27,7 +27,6 @@ export const msalConfig: Configuration = {
     // sessionStorage (not localStorage) so signing out of the tab actually
     // clears the session rather than persisting across browser restarts.
     cacheLocation: "sessionStorage",
-    storeAuthStateInCookie: false,
   },
   system: {
     loggerOptions: {

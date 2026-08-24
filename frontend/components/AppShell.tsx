@@ -5,10 +5,10 @@ import { useMsal } from "@azure/msal-react";
 import AuthGate from "@/components/AuthGate";
 import MainApp from "@/components/MainApp";
 import MsalRoot from "@/components/MsalRoot";
+import { API_BASE } from "@/lib/api";
 import { useAccessToken } from "@/lib/useAccessToken";
 import type { GraphMode } from "@/lib/types";
 
-const API_BASE = process.env.NEXT_PUBLIC_API_BASE_URL ?? "http://localhost:8000";
 const AZURE_CLIENT_ID = process.env.NEXT_PUBLIC_AZURE_CLIENT_ID;
 
 type ShellState = "loading" | "unreachable" | GraphMode;
@@ -41,7 +41,7 @@ export default function AppShell() {
   if (state === "unreachable") {
     return (
       <div className="flex h-screen items-center justify-center bg-surface px-6 text-center text-sm text-red-600">
-        Can&rsquo;t reach the backend. Is it running on :8000?
+        Can&rsquo;t reach the backend.
       </div>
     );
   }

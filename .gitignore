@@ -14,3 +14,4 @@ frontend/.env.local
 # Editors / OS
 .DS_Store
 .vscode/
+.vercel

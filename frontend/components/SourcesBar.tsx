@@ -21,7 +21,7 @@ export default function SourcesBar({ getToken, onSignOut }: SourcesBarProps) {
         if (!cancelled) setSources(data);
       })
       .catch(() => {
-        if (!cancelled) setError("Backend not reachable. Is it running on :8000?");
+        if (!cancelled) setError("Backend not reachable.");
       });
     return () => {
       cancelled = true;
